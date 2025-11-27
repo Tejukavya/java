@@ -1,0 +1,10 @@
+public Class Box{
+piblic static void main(String args []){
+int m=9, n=5;
+System.out.println("before swapping: m = " + m + ",n = " + n );
+int temp=m;
+m=n;
+n= temp;
+System.out.println("After swapping : m = " + m + " ,n = " + n);
+} 
+}
